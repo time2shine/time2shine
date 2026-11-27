@@ -1,10 +1,11 @@
 <div align="center">
 
-# Muhammad Rokonuzzaman
+<img src="./banner.svg" width="100%" alt="Muhammad Rokonuzzaman - Android TV, Media Automation, Edge Systems" />
 
-**Software & Android TV Developer · Media Automation · Edge Systems**
+<br /><br />
 
-[![GitHub](https://img.shields.io/badge/GitHub-time2shine-181717?style=flat-square&logo=github)](https://github.com/time2shine)
+[![Profile Views](https://komarev.com/ghpvc/?username=time2shine&color=0e75b6&style=flat-square&label=Profile+Views)](https://github.com/time2shine)
+[![GitHub Followers](https://img.shields.io/github/followers/time2shine?style=flat-square&color=181717&logo=github)](https://github.com/time2shine?tab=followers)
 [![Email](https://img.shields.io/badge/Email-rokonmagura%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rokonmagura@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Bangladesh-006A4E?style=flat-square)](https://github.com/time2shine)
 
@@ -14,11 +15,12 @@
 
 ### About Me
 
-I build **Android TV applications**, **automated media & EPG pipelines**, and **edge-distributed streaming tools** optimized for performance and low-resource hardware. My work spans native Kotlin/Android development, Python data & stream verification engines, and Cloudflare Workers/Pages edge delivery.
+I build **Android TV applications**, **automated media & EPG pipelines**, and **edge-distributed streaming tools** optimized for speed and low-resource hardware.
 
-- 📺 Building **PulseTV** — an Android TV streaming experience tailored for Bangladeshi viewers
-- ⚙️ Engineering automated **M3U / VOD / XMLTV EPG** ingestion and stream-probing pipelines
-- 📱 Developing mobile & web utilities with **Kotlin**, **Python**, and **JavaScript / TypeScript**
+- 🔭 Currently working on **[PulseTV](https://github.com/time2shine/PulseTV)** — a fast, ad-free Android TV & mobile streaming platform tailored for Bangladeshi viewers
+- ⚙️ Engineering automated **M3U / VOD / XMLTV EPG** ingestion, multi-tier stream probing, and Cloudflare edge delivery
+- 💬 Ask me about **Kotlin / Android TV**, **Python media automation**, **HLS / FFmpeg**, and **Cloudflare Workers & Pages**
+- 📫 Reach me at **[rokonmagura@gmail.com](mailto:rokonmagura@gmail.com)**
 
 ---
 
@@ -26,10 +28,10 @@ I build **Android TV applications**, **automated media & EPG pipelines**, and **
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| [**IPTV**](https://github.com/time2shine/IPTV) | BDIX-supported IPTV playlist with 600+ live channels & 10,000+ movies optimized for Bangladeshi users | `Python` · `M3U` · `BDIX` |
-| [**Rokon-IPTV**](https://github.com/time2shine/Rokon-IPTV) | Curated and automatically maintained M3U IPTV playlist with Bangla and international live TV channels | `Automation` · `EPG` |
-| [**PulseTV**](https://github.com/time2shine/PulseTV) | Purpose-built Android TV streaming client with EPG resolution and fast playback | `Kotlin` · `Android TV` |
-| [**IPTV-logos**](https://github.com/time2shine/IPTV-logos) | Canonical CDN-ready logo, thumbnail, and 2:3 poster asset repository for live TV & VOD | `Assets` · `CDN` |
+| [**PulseTV**](https://github.com/time2shine/PulseTV) | Purpose-built Android TV & mobile streaming app with BST EPG, Live Sports Hub & Trakt sync | `Kotlin` · `Android TV` |
+| [**IPTV**](https://github.com/time2shine/IPTV) | BDIX-supported IPTV playlist with 600+ live channels & 10,000+ movies optimized for Bangladesh | `Python` · `M3U` · `BDIX` |
+| [**Rokon-IPTV**](https://github.com/time2shine/Rokon-IPTV) | Curated and automatically maintained live TV M3U playlist powering PulseTV | `Automation` · `EPG` |
+| [**IPTV-logos**](https://github.com/time2shine/IPTV-logos) | Canonical CDN-ready channel logo, thumbnail, and 2:3 poster asset repository | `Assets` · `CDN` |
 | [**profitbook**](https://github.com/time2shine/profitbook) | Android application built in Kotlin | `Kotlin` |
 | [**Homebase**](https://github.com/time2shine/Homebase) | Web utility built with JavaScript | `JavaScript` |
 
@@ -51,12 +53,16 @@ I build **Android TV applications**, **automated media & EPG pipelines**, and **
 
 ---
 
-### GitHub Overview
+### GitHub Analytics
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=time2shine&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=time2shine&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117)
+<img src="https://github-readme-stats.vercel.app/api?username=time2shine&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" height="175" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=time2shine&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" height="175" alt="Top Languages" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=time2shine&theme=github-dark-blue&hide_border=true&background=0d1117" alt="GitHub Streak" />
 
 </div>
 
